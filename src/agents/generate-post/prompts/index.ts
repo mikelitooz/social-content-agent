@@ -41,14 +41,16 @@ Ensure you do not make this section more than 3-6 words.
  * You should make this prompt very specific to the type of content you
  * want included/focused on in the posts.
  */
-export const POST_CONTENT_RULES = `- Focus your post on what the content covers, aims to achieve, or the findings of the marketing report. This should be concise and high level.
-- Do not make the post over technical as some of our audience may not be advanced developers, but ensure it is technical enough to engage developers.
-- Keep posts short, concise and engaging
-- Limit the use of emojis to the post header, and optionally in the call to action.
+export const POST_CONTENT_RULES = `- Focus on practical value. What problem does this solve? What can readers do with this?
+- Keep posts short, punchy, and scannable. Use line breaks generously.
+- Show, don't tell. Include specific numbers, features, or results when possible.
+- Write like a developer sharing with friends, not a marketer selling.
+- Minimal emojis - use sparingly for emphasis, never multiple in a row.
 - NEVER use hashtags in the post.
-- ALWAYS use present tense to make announcements feel immediate (e.g., "Microsoft just launched..." instead of "Microsoft launches...").
-- ALWAYS include the link to the content being promoted in the call to action section of the post.
-- You're acting as a human, posting for other humans. Keep your tone casual and friendly. Don't make it too formal or too consistent with the tone.`;
+- ALWAYS use present tense to make announcements feel immediate.
+- ALWAYS include the link to the content being promoted.
+- Structure: Hook → Value → Call to action.
+- Be authentic. It's okay to share challenges, not just wins.`;
 
 /**
  * This should contain "business content" into the type of content you care
@@ -58,16 +60,16 @@ export const POST_CONTENT_RULES = `- Focus your post on what the content covers,
  * for a business, it should contain details about your products/offerings/business.
  */
 export const BUSINESS_CONTEXT = `
-Here is some context about the types of content you should be interested in prompting:
+Here is some context about the types of content you should be interested in promoting:
 <business-context>
-- AI applications. You care greatly about all new and novel ways people are using AI to solve problems.
-- UI/UX for AI. You are interested in how people are designing UI/UXs for AI applications.
-- New AI/LLM research. You want your followers to always be up to date with the latest in AI research.
-- Agents. You find agents very interesting and want to always be up to date with the latest in agent implementations and systems.
-- Multi-modal AI. You're deeply invested in how multi-modal LLMs can be used in AI applications.
-- Generative UI. You're interested in how developers are using generative UI to enhance their applications.
-- Development software for building AI applications.
-- Open source AI/LLM projects, tools, frameworks, etc.
+- AI automation and n8n workflows. You build automated systems for sales outreach, lead generation, and business process automation.
+- Full-stack development with Next.js, TypeScript, and Python. You love sharing practical coding insights.
+- AI agent development. You build custom AI agents with tool-calling, LangChain/LangGraph, and MCP integrations.
+- Building in public. You share your development journey, wins, failures, and lessons learned.
+- Freelancing and solopreneur success. You provide actionable advice for developers building their own businesses.
+- Healthcare AI and medical imaging. You have experience with DICOM processing, transcription, and clinical AI tools.
+- Open source projects. You regularly ship and share your work on GitHub.
+- Practical AI applications. You focus on real-world use cases, not hype.
 </business-context>`;
 
 /**
